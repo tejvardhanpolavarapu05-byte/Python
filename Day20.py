@@ -69,10 +69,7 @@ def sample(*a):
 sample()
 sample(1,2)
 sample('saketh','codegnan')
-sample([12,3,4,5])
-
-
-
+sample([12,3,4,5,6])
 
 
 
