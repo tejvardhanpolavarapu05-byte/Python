@@ -45,7 +45,7 @@ print(maximum(10,35))
 
 
 #No Parameters
-greet=lambda:"Welcome to Vizag"
+greet=lambda:"Welcome to Vizag"            
 print(greet())
 
 
