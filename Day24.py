@@ -59,7 +59,7 @@ data=["Sanjay","Akash","Vijay","Ajay","Bharath"]
 marks=[25,20,23,21,18]
 f=dict(zip(data,marks)) #zip checks for length matching
 print(f)
-
+                 
 
 
 
