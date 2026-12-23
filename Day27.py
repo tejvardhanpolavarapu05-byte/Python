@@ -12,7 +12,7 @@ from functools import reduce
 numbers = [1,5,2,3,4]
 result = reduce(lambda a,b:a+b,numbers)
 print(result)
-
+     
 #Largest Number from a collection
 data=list(map(int,input().split()))
 print(data)
