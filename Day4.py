@@ -93,7 +93,6 @@ d=str(ids) #every symbol/object will be a character
 print(d)
 print(len(d))
 
-"""
 #Frozensets----> It is an immutable set,unindexed,unordered
 #we can typecase it to list,tuple,set
 a=frozenset((12,32,12,32))
@@ -116,8 +115,7 @@ g=set(d)
 h=dict.fromkeys(d)
 print(e,f,g,h)
 
-
-
+"""
 
 
 
